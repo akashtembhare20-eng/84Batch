@@ -7,5 +7,6 @@ test('@Smoke_TC_001-Login_Logout',async({page})=>{
     await obj.openApplication();
     await obj.Login();
     await obj.Logout();
+    console.log("Execution Completed");
     
 });
